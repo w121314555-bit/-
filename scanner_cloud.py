@@ -29,7 +29,7 @@ MIN_REQ_INTERVAL = 0.08      # 約每秒 12.5 次請求，避免觸發 OKX 限�
 # ==========================================
 ADX_THRESH      = 15.0       # ADX 門檻 15
 VOL_MULT        = 1.2        # 放量倍數
-MIN_GRADE_SCORE = 2          # 3 = 只推 S級；2 = 推 S級 + A級
+MIN_GRADE_SCORE = 3          # 3 = 只推 S級；2 = 推 S級 + A級
 
 SWING_LOOKBACK  = 10
 SL_ATR_BUFFER   = 0.5
